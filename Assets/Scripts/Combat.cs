@@ -318,13 +318,8 @@ public class Combat : MonoBehaviour
                 if (targetDamage.IsDefeated())
                     continue;
 
-                int hitDamage = Mathf.Max(0, settings.damage);
-                bool lethalHit = hitDamage >= targetDamage.GetHealth();
-                targetDamage.TakeDamage(hitDamage);
-
-                // The stock manager may respawn the target during TakeDamage.
-                if (lethalHit)
-                    continue;
+                // Add damage first so this hit uses the new total for knockback.
+                targetDamage.TakeDamage(Mathf.Max(0, settings.damage));
             }
             else
             {

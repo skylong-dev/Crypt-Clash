@@ -1,0 +1,720 @@
+{
+  "frame_size": [
+    128,
+    128
+  ],
+  "native_frame_size": [
+    64,
+    64
+  ],
+  "direction": "right",
+  "order": "left to right",
+  "palette": [
+    "#0d0b12",
+    "#242031",
+    "#393444",
+    "#514c61",
+    "#767184",
+    "#a5a1b2",
+    "#d3cfdb",
+    "#f0edf2",
+    "#481e30",
+    "#6c2539",
+    "#9f3349",
+    "#c64b5c",
+    "#ed7680",
+    "#6e4022",
+    "#a97029",
+    "#d9a637",
+    "#f6cd54",
+    "#fff0a4",
+    "#39214f",
+    "#613593",
+    "#9560cf",
+    "#c393ed",
+    "#e6cdff",
+    "#e4f2ff"
+  ],
+  "animations": [
+    {
+      "name": "Idle",
+      "category": "Movement",
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Movement/Idle.png",
+      "native_64_path": "Native64/Movement/Idle.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "Walk",
+      "category": "Movement",
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Movement/Walk.png",
+      "native_64_path": "Native64/Movement/Walk.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "Run",
+      "category": "Movement",
+      "frames": 8,
+      "fps": 14,
+      "loop": true,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Movement/Run.png",
+      "native_64_path": "Native64/Movement/Run.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "DashStart",
+      "category": "Movement",
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Movement/DashStart.png",
+      "native_64_path": "Native64/Movement/DashStart.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "DashEnd",
+      "category": "Movement",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Movement/DashEnd.png",
+      "native_64_path": "Native64/Movement/DashEnd.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "CrouchEnter",
+      "category": "Crouch",
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Crouch/CrouchEnter.png",
+      "native_64_path": "Native64/Crouch/CrouchEnter.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "CrouchIdle",
+      "category": "Crouch",
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Crouch/CrouchIdle.png",
+      "native_64_path": "Native64/Crouch/CrouchIdle.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "CrouchWalk",
+      "category": "Crouch",
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Crouch/CrouchWalk.png",
+      "native_64_path": "Native64/Crouch/CrouchWalk.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "CrouchExit",
+      "category": "Crouch",
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Crouch/CrouchExit.png",
+      "native_64_path": "Native64/Crouch/CrouchExit.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "JumpStartup",
+      "category": "Jump",
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Jump/JumpStartup.png",
+      "native_64_path": "Native64/Jump/JumpStartup.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "JumpAirborne",
+      "category": "Jump",
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Jump/JumpAirborne.png",
+      "native_64_path": "Native64/Jump/JumpAirborne.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "DoubleJump",
+      "category": "Jump",
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Jump/DoubleJump.png",
+      "native_64_path": "Native64/Jump/DoubleJump.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "Fall",
+      "category": "Jump",
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Jump/Fall.png",
+      "native_64_path": "Native64/Jump/Fall.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "JumpLand",
+      "category": "Jump",
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Jump/JumpLand.png",
+      "native_64_path": "Native64/Jump/JumpLand.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "Hurt",
+      "category": "DefenseAndDamage",
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/DefenseAndDamage/Hurt.png",
+      "native_64_path": "Native64/DefenseAndDamage/Hurt.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "Guard",
+      "category": "DefenseAndDamage",
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/DefenseAndDamage/Guard.png",
+      "native_64_path": "Native64/DefenseAndDamage/Guard.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "ShieldHit",
+      "category": "DefenseAndDamage",
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/DefenseAndDamage/ShieldHit.png",
+      "native_64_path": "Native64/DefenseAndDamage/ShieldHit.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "GetUp",
+      "category": "DefenseAndDamage",
+      "frames": 8,
+      "fps": 14,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/DefenseAndDamage/GetUp.png",
+      "native_64_path": "Native64/DefenseAndDamage/GetUp.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "KODazed",
+      "category": "DefenseAndDamage",
+      "frames": 8,
+      "fps": 12,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/DefenseAndDamage/KODazed.png",
+      "native_64_path": "Native64/DefenseAndDamage/KODazed.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "LightGroundNeutral",
+      "category": "LightGround",
+      "frames": 8,
+      "fps": 22,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/LightGround/LightGroundNeutral.png",
+      "native_64_path": "Native64/LightGround/LightGroundNeutral.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "LightGroundForward",
+      "category": "LightGround",
+      "frames": 8,
+      "fps": 22,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/LightGround/LightGroundForward.png",
+      "native_64_path": "Native64/LightGround/LightGroundForward.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "LightGroundUp",
+      "category": "LightGround",
+      "frames": 8,
+      "fps": 22,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/LightGround/LightGroundUp.png",
+      "native_64_path": "Native64/LightGround/LightGroundUp.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "LightGroundDown",
+      "category": "LightGround",
+      "frames": 8,
+      "fps": 22,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/LightGround/LightGroundDown.png",
+      "native_64_path": "Native64/LightGround/LightGroundDown.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "LightAirNeutral",
+      "category": "LightAir",
+      "frames": 8,
+      "fps": 22,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/LightAir/LightAirNeutral.png",
+      "native_64_path": "Native64/LightAir/LightAirNeutral.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "LightAirForward",
+      "category": "LightAir",
+      "frames": 8,
+      "fps": 22,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/LightAir/LightAirForward.png",
+      "native_64_path": "Native64/LightAir/LightAirForward.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "LightAirBackward",
+      "category": "LightAir",
+      "frames": 8,
+      "fps": 22,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/LightAir/LightAirBackward.png",
+      "native_64_path": "Native64/LightAir/LightAirBackward.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "LightAirUp",
+      "category": "LightAir",
+      "frames": 8,
+      "fps": 22,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/LightAir/LightAirUp.png",
+      "native_64_path": "Native64/LightAir/LightAirUp.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "LightAirDown",
+      "category": "LightAir",
+      "frames": 8,
+      "fps": 22,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/LightAir/LightAirDown.png",
+      "native_64_path": "Native64/LightAir/LightAirDown.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "HeavyGroundNeutral",
+      "category": "HeavyGround",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/HeavyGround/HeavyGroundNeutral.png",
+      "native_64_path": "Native64/HeavyGround/HeavyGroundNeutral.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "HeavyGroundForward",
+      "category": "HeavyGround",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/HeavyGround/HeavyGroundForward.png",
+      "native_64_path": "Native64/HeavyGround/HeavyGroundForward.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "HeavyGroundUp",
+      "category": "HeavyGround",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/HeavyGround/HeavyGroundUp.png",
+      "native_64_path": "Native64/HeavyGround/HeavyGroundUp.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "HeavyGroundDown",
+      "category": "HeavyGround",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/HeavyGround/HeavyGroundDown.png",
+      "native_64_path": "Native64/HeavyGround/HeavyGroundDown.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "HeavyAirNeutral",
+      "category": "HeavyAir",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/HeavyAir/HeavyAirNeutral.png",
+      "native_64_path": "Native64/HeavyAir/HeavyAirNeutral.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "HeavyAirForward",
+      "category": "HeavyAir",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/HeavyAir/HeavyAirForward.png",
+      "native_64_path": "Native64/HeavyAir/HeavyAirForward.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "HeavyAirBackward",
+      "category": "HeavyAir",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/HeavyAir/HeavyAirBackward.png",
+      "native_64_path": "Native64/HeavyAir/HeavyAirBackward.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "HeavyAirUp",
+      "category": "HeavyAir",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/HeavyAir/HeavyAirUp.png",
+      "native_64_path": "Native64/HeavyAir/HeavyAirUp.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "HeavyAirDown",
+      "category": "HeavyAir",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/HeavyAir/HeavyAirDown.png",
+      "native_64_path": "Native64/HeavyAir/HeavyAirDown.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "SpecialProjectile",
+      "category": "Specials",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Specials/SpecialProjectile.png",
+      "native_64_path": "Native64/Specials/SpecialProjectile.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "SpecialLungeBurst",
+      "category": "Specials",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Specials/SpecialLungeBurst.png",
+      "native_64_path": "Native64/Specials/SpecialLungeBurst.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    },
+    {
+      "name": "SpecialUpBurst",
+      "category": "Specials",
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "frame_width": 128,
+      "frame_height": 128,
+      "sheet_width": 1024,
+      "sheet_height": 128,
+      "path": "AnimationSheets/Specials/SpecialUpBurst.png",
+      "native_64_path": "Native64/Specials/SpecialUpBurst.png",
+      "pivot": [
+        0.5,
+        0.125
+      ]
+    }
+  ]
+}

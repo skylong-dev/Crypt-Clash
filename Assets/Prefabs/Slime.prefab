@@ -204,11 +204,11 @@ MonoBehaviour:
   - attackType: 0
     variation: 1
     isAirAttack: 0
-    damage: 10
+    damage: 15
     range: 1.2
     hitboxSize: {x: 1.2, y: 1}
-    horizontalKnockback: 5
-    verticalKnockback: 2
+    horizontalKnockback: 2
+    verticalKnockback: 5
   - attackType: 0
     variation: 3
     isAirAttack: 0
@@ -360,8 +360,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2a5fc31cc8a7e24e857fa11c58e9f6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Damage
-  maxHealth: 100
-  health: 100
+  damagePercent: 0
   playerNumber: 1
   respawnPoint: {fileID: 0}
 --- !u!114 &7144738357017791458
@@ -408,6 +407,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Knockback
   defaultKnockback: 5
   upwardForce: 2
+  knockbackGrowthPerPercent: 0.01
 --- !u!1 &3420011265937030927
 GameObject:
   m_ObjectHideFlags: 0

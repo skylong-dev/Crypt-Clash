@@ -1,0 +1,300 @@
+{
+  "animations": 40,
+  "frames": 320,
+  "frame_size": [
+    128,
+    128
+  ],
+  "sheet_size": [
+    1024,
+    128
+  ],
+  "palette_colors": 24,
+  "minimum_clearance_pixels": 6,
+  "rgba": true,
+  "binary_alpha": true,
+  "exact_two_by_two_pixels": true,
+  "original_names_match": true,
+  "details": [
+    {
+      "animation": "Idle",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 20,
+      "sha256": "9e2a427a4e2861c2e246f725ca79395cfbfe87618af8bdf459547ce1188ac658"
+    },
+    {
+      "animation": "Walk",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 20,
+      "sha256": "de0864609f156ccad99911e6c95a66077c659ce36b5bafc718519826eeca2f7f"
+    },
+    {
+      "animation": "Run",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 20,
+      "sha256": "11b37b474fddc61fdc183cced8afcb1263dce82dcf0c2df65b8fea769ffba749"
+    },
+    {
+      "animation": "DashStart",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 16,
+      "sha256": "9c3f0c66899dfb0697d80302935a784f2cf5b2b7b36946e72459b3c2b56897dc"
+    },
+    {
+      "animation": "DashEnd",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 18,
+      "sha256": "26b57421c610cb37fa30af6c3651a45245c2fba6548930c183542f7bd4053df8"
+    },
+    {
+      "animation": "CrouchEnter",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 20,
+      "sha256": "3ae1257e6f5642bdd14ffe32134bdc809b741fe82eab2beae91d8c1a40b07c9e"
+    },
+    {
+      "animation": "CrouchIdle",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 20,
+      "sha256": "9f5a9e760526c43050ca8a818f32321bba1734a46df87ce6cfe0ccd95b8eb32e"
+    },
+    {
+      "animation": "CrouchWalk",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 20,
+      "sha256": "a515989190975315374a84dd1aab3b7dcbb2800831789973771b82da76510204"
+    },
+    {
+      "animation": "CrouchExit",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 18,
+      "sha256": "0fb725e3eb606365277e922a3069d3942a8f9b7f699c49d8e803c38b2a34857f"
+    },
+    {
+      "animation": "JumpStartup",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 20,
+      "sha256": "18f4f761253e37dc4976c0a183e17363de6950b2a73a904ac077f03d86e6dbf5"
+    },
+    {
+      "animation": "JumpAirborne",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 18,
+      "sha256": "916b3b62162ff8f5b2b5e7df6abf3c809f01346f64684961ca2e1dd038386767"
+    },
+    {
+      "animation": "DoubleJump",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 8,
+      "sha256": "9da39d5c797f63024fc6a630a414a2b8f2db4ec3fc09d267c248ab39fe79721f"
+    },
+    {
+      "animation": "Fall",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 14,
+      "sha256": "9c0f9812ba8713e7adfca355370946ae768e34eb40615e5ad45a0713075ded39"
+    },
+    {
+      "animation": "JumpLand",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 18,
+      "sha256": "9a1fbd8f3aff142db6c1bb74beaaa71c89635f867874d31aa2d11069c6563f39"
+    },
+    {
+      "animation": "Hurt",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 18,
+      "sha256": "3851a42c556795798524d55270dbcfc01eb7a922b34d45274156568840be21f8"
+    },
+    {
+      "animation": "Guard",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 18,
+      "sha256": "9f6c14be8f579556c712446863b1916ca84c305dbbfd7313575b3077e02e5976"
+    },
+    {
+      "animation": "ShieldHit",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 20,
+      "sha256": "6a4fd67ef72f4c418a3c04e7571159fbfe24795f5f428bec9f73a742460cc95a"
+    },
+    {
+      "animation": "GetUp",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 18,
+      "sha256": "84e2a32e69faddc1bcb150604ec034f27a6d916e9486621cdc4b55e9b657711f"
+    },
+    {
+      "animation": "KODazed",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 16,
+      "sha256": "24509730ac0ef6700addf1cbe3303d19957a11118c6a3ba719b2dfce795b6238"
+    },
+    {
+      "animation": "LightGroundNeutral",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 8,
+      "sha256": "406595e04b530db97132737c8013e295b89ae44c50087f1858b0f7a6fd35e06b"
+    },
+    {
+      "animation": "LightGroundForward",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 10,
+      "sha256": "0bc3e168bcf9742c6ba4b63fcb5d5b3cb91cd03c422ef369a65adab0de2282a4"
+    },
+    {
+      "animation": "LightGroundUp",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 20,
+      "sha256": "8583867ee95ffbf6904cf79cfba9538306e8b7c7217c32cd20700a6e8f2af0ad"
+    },
+    {
+      "animation": "LightGroundDown",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 12,
+      "sha256": "c0f6e56ba2388c090f81d329add60c9dd7b359313848c5299a3925ee3fbddfe0"
+    },
+    {
+      "animation": "LightAirNeutral",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 14,
+      "sha256": "901d8b7b97a76d4b1454e01ad9694d6c2dcd7ee4c164845d20941b3e3d5485fc"
+    },
+    {
+      "animation": "LightAirForward",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 10,
+      "sha256": "e9b6d0207e03c6be7d3f0a97a9d3848c209d7558d4eaa2de3a698ebc1d14fc40"
+    },
+    {
+      "animation": "LightAirBackward",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 18,
+      "sha256": "733a805ac0f83839e96b229ce7666bc10e869dca6ec29fa9a63ee2f5a01ab4ff"
+    },
+    {
+      "animation": "LightAirUp",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 14,
+      "sha256": "001c2ed2760a3e3fc59d32df04bcd21ed4715de7b0e775804dd4004e6c8ebad5"
+    },
+    {
+      "animation": "LightAirDown",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 12,
+      "sha256": "b1aad054837cc23e423cd8bfd89a5a49702c065365139e4f7ca97a3330a2168a"
+    },
+    {
+      "animation": "HeavyGroundNeutral",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 8,
+      "sha256": "d9e4ca7f54a7efd51923c5780dd7a137ccddab97aceb84df9b1ce8929d69ea52"
+    },
+    {
+      "animation": "HeavyGroundForward",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 6,
+      "sha256": "b4316947a2296a9379f799c07f2db41d4cb0180dbecff6103376ff29d3109b1b"
+    },
+    {
+      "animation": "HeavyGroundUp",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 8,
+      "sha256": "37d924642bcc07fa1cb432696672d0af0688e0b544376dc1d4fca626c032bbf1"
+    },
+    {
+      "animation": "HeavyGroundDown",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 8,
+      "sha256": "049930e96ab249bf87311ff2617107d422541b64988845740257bc5d48408676"
+    },
+    {
+      "animation": "HeavyAirNeutral",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 14,
+      "sha256": "ee5d4fb172b8be12b4567d9ddcec7f82fe1cfd0cf8f3b0ee8b3aab1f9754bdc3"
+    },
+    {
+      "animation": "HeavyAirForward",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 8,
+      "sha256": "220e86b8552df021b476787bc8017a696888eda6c5f3e765acd680deb435982b"
+    },
+    {
+      "animation": "HeavyAirBackward",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 10,
+      "sha256": "8d9b3c25160085893acb0163b76a3aa09308b68008c856bfdf0c9a9d329039a0"
+    },
+    {
+      "animation": "HeavyAirUp",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 10,
+      "sha256": "5cd67f4f4d03ddb94518427497a809e4731c10123d439dcfe25018b0bd223f71"
+    },
+    {
+      "animation": "HeavyAirDown",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 6,
+      "sha256": "ab5e3cbc49b3662180dd84c86e780304710ecb50ac590fe84e8be2eb9ea57c4e"
+    },
+    {
+      "animation": "SpecialProjectile",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 16,
+      "sha256": "8908c1d2579bb26c843691792efefe96bc36343e2eb2f89c045c2f924f5547c5"
+    },
+    {
+      "animation": "SpecialLungeBurst",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 10,
+      "sha256": "6adf74e61b0de187da5df9de8939bdca05796dedc07472e33ae080bc67762a5e"
+    },
+    {
+      "animation": "SpecialUpBurst",
+      "frames": 8,
+      "distinct_frames": 8,
+      "clearance": 10,
+      "sha256": "a0c3508bfa43955d8cc6fceb08219c6c1e99d261140df70fe0c47f6ea958e28d"
+    }
+  ]
+}

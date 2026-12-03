@@ -1,9 +1,9 @@
-
 using UnityEngine;
 
 public class BattlesCharacterSpawner : MonoBehaviour
 {
-    [Header("Player Prefabs")]
+    [Header("Fallback Player Prefabs")]
+    // Used when starting the battle without a saved character selection.
     public GameObject player1Prefab;
     public GameObject player2Prefab;
 
@@ -19,12 +19,16 @@ public class BattlesCharacterSpawner : MonoBehaviour
 
         if (playerNumber == 1)
         {
-            prefab = player1Prefab;
+            prefab = CharacterSelectionData.Player1Prefab != null
+                ? CharacterSelectionData.Player1Prefab
+                : player1Prefab;
             spawnPoint = player1Spawn;
         }
         else if (playerNumber == 2)
         {
-            prefab = player2Prefab;
+            prefab = CharacterSelectionData.Player2Prefab != null
+                ? CharacterSelectionData.Player2Prefab
+                : player2Prefab;
             spawnPoint = player2Spawn;
         }
         else
@@ -66,7 +70,7 @@ public class BattlesCharacterSpawner : MonoBehaviour
         // Initialize player
         damage.InitializeForMatch(playerNumber, spawnPoint);
 
-        Debug.Log("Player " + playerNumber + " spawned!");
+        Debug.Log("Player " + playerNumber + " spawned as " + prefab.name + ".", newPlayer);
 
         return damage;
     }

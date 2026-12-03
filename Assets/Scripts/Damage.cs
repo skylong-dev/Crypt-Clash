@@ -3,9 +3,9 @@ using UnityEngine;
 
 public class Damage : MonoBehaviour
 {
-    [Header("Health Settings")]
-    public int maxHealth = 100;
-    public int health = 100;
+    [Header("Accumulated Damage")]
+    [Tooltip("Starts at 0% each stock. Higher damage increases knockback; it never causes a KO by itself.")]
+    [SerializeField, Min(0f)] private float damagePercent = 0f;
 
     [Header("Player Settings")]
     public int playerNumber = 1;
@@ -17,11 +17,7 @@ public class Damage : MonoBehaviour
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-    }
-
-    void Start()
-    {
-        health = maxHealth;
+        damagePercent = 0f;
     }
 
     public void InitializeForMatch(int slot, Transform spawnPoint)
@@ -32,23 +28,18 @@ public class Damage : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
-        if (defeated)
+        if (defeated || damage <= 0)
             return;
 
-        health -= damage;
-        health = Mathf.Max(0, health);
+        // Damage accumulates past 100%. Only a death zone can cost a stock.
+        damagePercent += damage;
 
         Debug.Log(
-            gameObject.name + " took " + damage + " damage."
+            gameObject.name + " took " + damage + " damage. Total: " + damagePercent + "%."
         );
-
-        if (health <= 0)
-        {
-            LoseStock();
-        }
     }
 
-    // Called when a player loses all health or falls off the stage
+    // Called by DeathZone when a player leaves the playable area.
     public void LoseStock()
     {
         if (defeated)
@@ -93,16 +84,16 @@ public class Damage : MonoBehaviour
             );
         }
 
-        // Restore health
-        health = maxHealth;
+        // Every new stock starts at 0% damage.
+        damagePercent = 0f;
 
         // Allow player to fight again
         defeated = false;
     }
 
-    public int GetHealth()
+    public float GetDamagePercent()
     {
-        return health;
+        return damagePercent;
     }
 
     public bool IsDefeated()

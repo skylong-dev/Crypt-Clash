@@ -430,8 +430,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 350, y: -212.5}
-  m_SizeDelta: {x: -1100, y: -525}
+  m_AnchoredPosition: {x: 548, y: -205.29}
+  m_SizeDelta: {x: -1849.53, y: -726.7966}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &375837177
 MonoBehaviour:
@@ -819,7 +819,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 150, y: -18.249}
+  m_AnchoredPosition: {x: 150, y: -18.249023}
   m_SizeDelta: {x: 258.498, y: 36.498}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &667324574
@@ -842,7 +842,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Gurt
+  m_text: Knight
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1520,8 +1520,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterButton
   characterSelectManager: {fileID: 1093961269}
-  characterSprite: {fileID: 3605578313848945866, guid: 1676e8cb2862f584ba6bb5f980f59790, type: 3}
-  characterPrefab: {fileID: 2614296963883142849, guid: 08029960d34cc5e429d5687600f61f2f, type: 3}
+  characterSprite: {fileID: 4723107735738678597, guid: 694e8b1c6def6b5489cb5a49b5783aa7, type: 3}
+  characterPrefab: {fileID: 2614296963883142849, guid: 1dc7896f05aebd448be5e81b380e7be4, type: 3}
   button: {fileID: 1203175697}
 --- !u!1 &1291198857
 GameObject:
@@ -1560,8 +1560,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -350, y: -212.5}
-  m_SizeDelta: {x: -1100, y: -525}
+  m_AnchoredPosition: {x: -569, y: -205.29}
+  m_SizeDelta: {x: -1849.5, y: -726.79}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1291198859
 MonoBehaviour:
@@ -1812,7 +1812,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3605578313848945866, guid: 1676e8cb2862f584ba6bb5f980f59790, type: 3}
+  m_Sprite: {fileID: 4723107735738678597, guid: 694e8b1c6def6b5489cb5a49b5783aa7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
